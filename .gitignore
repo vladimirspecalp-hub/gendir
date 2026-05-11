@@ -1,0 +1,7 @@
+# Logs
+*.log
+vault/sessions/*.log
+
+# OS
+.DS_Store
+Thumbs.db

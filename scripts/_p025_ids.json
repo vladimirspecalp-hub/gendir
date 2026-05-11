@@ -1,0 +1,29 @@
+{
+  "umbrella": "936335f4-9a59-4842-be79-565006716939",
+  "umbrella_ident": "MSP-243",
+  "agents": {
+    "head": "786c43fa-2279-4b44-ac3f-38af787fe1aa",
+    "sysadmin": "eca71b89-b53e-4738-8f41-5b1be989fecf",
+    "frontend": "0445c417-e642-4a1e-a993-72cc301f4f3b",
+    "qa": "f95b1e6a-2b8a-4ab6-a7f2-1aafb6006178",
+    "ceo": "378bdac6-6dd0-414f-8f55-26e628d413ef"
+  },
+  "tasks": {
+    "m1": "MSP-244",
+    "m2": "MSP-245",
+    "m3": "MSP-246",
+    "m4": "MSP-247",
+    "m5": "MSP-248",
+    "m6": "MSP-249",
+    "m7": "MSP-250"
+  },
+  "task_ids": {
+    "m1": "fcad41d7-106c-4423-9358-fb8b1a463506",
+    "m2": "e2fbbc0a-3d0a-462b-b162-f10b816c7697",
+    "m3": "9126fda5-5d33-4096-b742-00407bae3836",
+    "m4": "55bba73d-7f41-48e1-bb4a-25e1d2f6daf5",
+    "m5": "02e4dc1f-2ddb-48fd-b57d-b480e59b4a31",
+    "m6": "c15fa6a9-3018-4935-b8f6-77fd5d346246",
+    "m7": "f2d4e74a-d5ff-406d-8e1e-aea7ee01d846"
+  }
+}

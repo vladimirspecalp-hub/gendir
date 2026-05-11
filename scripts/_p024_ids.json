@@ -1,0 +1,27 @@
+{
+  "u1": "1f2f1bb1-eeb7-494c-b24d-b08ebc8f8390",
+  "u1_ident": "MSP-228",
+  "u2": "8e4ef7b7-8ce3-4aa5-88e0-3549d0fad85e",
+  "u2_ident": "MSP-233",
+  "agents": {
+    "head": "786c43fa-2279-4b44-ac3f-38af787fe1aa",
+    "sysadmin": "eca71b89-b53e-4738-8f41-5b1be989fecf",
+    "frontend": "0445c417-e642-4a1e-a993-72cc301f4f3b",
+    "qa": "f95b1e6a-2b8a-4ab6-a7f2-1aafb6006178"
+  },
+  "track1": {
+    "t11": "MSP-229",
+    "t12": "MSP-230",
+    "t13": "MSP-231",
+    "t14": "MSP-232"
+  },
+  "track2": {
+    "b1": "MSP-235",
+    "b2": "MSP-234",
+    "b3": "MSP-236",
+    "c1": "MSP-237",
+    "c2": "MSP-238",
+    "e1": "MSP-239",
+    "t27": "MSP-240"
+  }
+}
